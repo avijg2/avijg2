@@ -6,6 +6,7 @@ I'm an end-to-end data scientist and ML / AI engineer — I work across quant re
 - 💻 B.Tech in Computer Science, Manipal University Jaipur
 - 💼 Data Scientist at Dell Technologies for 2 years
 - 🎯 Interested in quant finance, and in Forward Deployed Engineer / AI Engineer roles
+- 🚀 Currently applying to in-person university hackathons for Jan–Feb 2027 (DataHacks, PennApps, Hacklytics, and more)
 
 ## Connect
 
