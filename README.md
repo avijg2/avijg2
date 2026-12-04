@@ -31,9 +31,3 @@ Every project above is built, tested, and documented end to end — data pipelin
 ![pytest](https://img.shields.io/badge/pytest-0A9EDC?style=flat&logo=pytest&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat&logo=githubactions&logoColor=white)
-
-## GitHub stats
-
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=avijg2&show_icons=true&theme=default)
-![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=avijg2&layout=compact&theme=default)
-
